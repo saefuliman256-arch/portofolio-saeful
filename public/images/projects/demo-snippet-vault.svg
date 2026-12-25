@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#050914" />
+  <rect x="72" y="68" width="1056" height="614" rx="22" fill="#0b1326" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="2" />
+  <circle cx="118" cy="112" r="8" fill="#ef4444" />
+  <circle cx="146" cy="112" r="8" fill="#f59e0b" />
+  <circle cx="174" cy="112" r="8" fill="#22c55e" />
+  <text x="118" y="210" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="26">const vault = createSnippetIndex();</text>
+  <text x="118" y="260" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="26">vault.search({ tag: "nextjs", fast: true });</text>
+</svg>
