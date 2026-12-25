@@ -56,9 +56,9 @@ export const profileData: ProfileData = {
   // Default mengarah ke halaman /cv yang siap cetak ke PDF tanpa 404.
   // Jika sudah punya PDF statis, letakkan di public/documents/cv-saeful-iman.pdf
   // lalu ubah nilai cvUrl menjadi "/documents/cv-saeful-iman.pdf".
-  cvUrl: "/cv",
-  cvLabel: "Download CV",
-  cvHint: "Membuka halaman CV siap simpan ke PDF (ATS-friendly).",
+  cvUrl: "https://mail.google.com/mail/?view=cm&fs=1&to=saefuliman256@gmail.com&su=Permintaan%20CV%20-%20Saeful%20Iman",
+  cvLabel: "Minta CV via Email",
+  cvHint: "Kirim email untuk meminta salinan CV terbaru.",
   education: {
     institution: "Universitas Sebelas April",
     faculty: "Fakultas Teknologi Informasi",
@@ -67,7 +67,7 @@ export const profileData: ProfileData = {
     location: "Sumedang, Indonesia",
     period: "Aktif (2025)",
     status: "Sedang Ditempuh",
-  },
+  }, 
   about: {
     intro: [
       "Saya Saeful Iman, mahasiswa Program Studi Informatika di Fakultas Teknologi Informasi, Universitas Sebelas April, Sumedang, Indonesia.",
