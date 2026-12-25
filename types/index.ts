@@ -1,4 +1,4 @@
-export type SocialPlatform = "github" | "linkedin" | "instagram" | "email";
+export type SocialPlatform = "github" | "instagram" | "email";
 
 export interface SocialLink {
   platform: SocialPlatform;

@@ -98,13 +98,6 @@ export const profileData: ProfileData = {
       handle: "@saefuliman256-arch",
     },
     {
-      platform: "linkedin",
-      label: "LinkedIn",
-      // Isi URL profil LinkedIn Anda jika sudah siap ditampilkan publik
-      url: "",
-      handle: "Belum ditautkan",
-    },
-    {
       platform: "instagram",
       label: "Instagram",
       // Isi URL profil Instagram Anda jika sudah siap ditampilkan publik

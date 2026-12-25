@@ -8,7 +8,6 @@ import {
   GraduationCap,
   Instagram,
   Layout,
-  Linkedin,
   Mail,
   Server,
   Sparkles,
@@ -29,7 +28,6 @@ export const SKILL_ICON_MAP: Record<SkillIconName, ComponentType<LucideProps>> =
 
 export const SOCIAL_ICON_MAP: Record<SocialPlatform, ComponentType<LucideProps>> = {
   github: Github,
-  linkedin: Linkedin,
   instagram: Instagram,
   email: Mail,
 };
